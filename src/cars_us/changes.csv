@@ -1,0 +1,345 @@
+index,make,model,field,old_value,new_value
+45,Toyota,Prius,body,,hatchback
+45,Toyota,Prius,size,,midsize
+46,Toyota,Land Cruiser,body,,suv
+46,Toyota,Land Cruiser,size,,midsize
+48,Toyota,Yaris,body,,hatchback
+48,Toyota,Yaris,size,,compact
+49,Toyota,Avalon,body,,sedan
+49,Toyota,Avalon,size,,midsize
+52,Toyota,Venza,body,,suv
+52,Toyota,Venza,size,,compact
+56,Toyota,Mirai,body,,sedan
+56,Toyota,Mirai,size,,subcompact
+59,Toyota,Prius V,body,,wagon
+59,Toyota,Prius V,size,,midsize
+60,Toyota,Prius C,body,,hatchback
+60,Toyota,Prius C,size,,compact
+62,Honda,Odyssey,size,,midsize
+63,Honda,Fit,body,,wagon
+63,Honda,Fit,size,,midsize
+64,Honda,CR-Z,body,,sports
+64,Honda,CR-Z,size,,compact
+195,Ford,Transit Connect,body,,sedan
+195,Ford,Transit Connect,size,,midsize
+200,Ford,Fiesta,body,,sedan
+200,Ford,Fiesta,size,,subcompact
+210,Chevrolet,Aveo,body,,sedan
+210,Chevrolet,Aveo,size,,compact
+211,Chevrolet,Camaro,body,,sedan
+211,Chevrolet,Camaro,size,,subcompact
+213,Chevrolet,Cruze,body,,sedan
+213,Chevrolet,Cruze,size,,compact
+214,Chevrolet,Impala,body,,sedan
+214,Chevrolet,Impala,size,,fullsize
+215,Chevrolet,Malibu,body,,sedan
+215,Chevrolet,Malibu,size,,midsize
+216,Chevrolet,Sonic,body,,sedan
+216,Chevrolet,Sonic,size,,compact
+217,Chevrolet,Spark,body,,sedan
+217,Chevrolet,Spark,size,,subcompact
+218,Chevrolet,SS,body,,sedan
+218,Chevrolet,SS,size,,fullsize
+219,Chevrolet,Volt,body,,sedan
+219,Chevrolet,Volt,size,,compact
+232,Chevrolet,Trax,body,,wagon
+232,Chevrolet,Trax,size,,midsize
+233,Chevrolet,Impala Limited,body,,sedan
+233,Chevrolet,Impala Limited,size,,fullsize
+240,Chevrolet,Cruze Limited,body,,hatchback
+240,Chevrolet,Cruze Limited,size,,midsize
+241,Chevrolet,Malibu Limited,body,,hatchback
+241,Chevrolet,Malibu Limited,size,,midsize
+242,Nissan,GT-R,body,,sedan
+242,Nissan,GT-R,size,,subcompact
+243,Nissan,Versa,body,,sedan
+243,Nissan,Versa,size,,compact
+245,Nissan,Leaf,body,,sedan
+245,Nissan,Leaf,size,,midsize
+246,Nissan,370Z,body,,sports
+246,Nissan,370Z,size,,compact
+248,Nissan,Juke,body,,wagon
+248,Nissan,Juke,size,,midsize
+250,Nissan,Quest,body,,minivan
+250,Nissan,Quest,size,,midsize
+254,Nissan,Maxima,body,,hatchback
+254,Nissan,Maxima,size,,midsize
+255,Hyundai,Equus,body,,sedan
+255,Hyundai,Equus,size,,fullsize
+258,Hyundai,Veloster,body,,sedan
+258,Hyundai,Veloster,size,,compact
+259,Hyundai,Genesis Coupe,body,,sedan
+259,Hyundai,Genesis Coupe,size,,subcompact
+260,Hyundai,Azera,body,,sedan
+260,Hyundai,Azera,size,,fullsize
+261,Hyundai,Accent,body,,sedan
+261,Hyundai,Accent,size,,compact
+262,Hyundai,Genesis,body,,sedan
+262,Hyundai,Genesis,size,,fullsize
+266,Kia,Rio,body,,sedan
+266,Kia,Rio,size,,compact
+267,Kia,Soul,body,,wagon
+267,Kia,Soul,size,,midsize
+268,Kia,Forte,body,,sedan
+268,Kia,Forte,size,,midsize
+269,Kia,Rondo,body,,wagon
+269,Kia,Rondo,size,,midsize
+270,Kia,Optima,body,,sedan
+270,Kia,Optima,size,,fullsize
+271,Kia,Sedona,body,,minivan
+271,Kia,Sedona,size,,midsize
+274,Kia,Cadenza,body,,sedan
+274,Kia,Cadenza,size,,fullsize
+275,Kia,K900,body,,sedan
+275,Kia,K900,size,,fullsize
+276,Kia,Forte Koup,body,,sedan
+276,Kia,Forte Koup,size,,compact
+280,Subaru,Impreza,body,,wagon
+280,Subaru,Impreza,size,,midsize
+281,Subaru,WRX,body,,sedan
+281,Subaru,WRX,size,,midsize
+284,Tesla,Model S,body,,sedan
+284,Tesla,Model S,size,,fullsize
+290,BMW,328i,body,,sedan
+290,BMW,328i,size,,compact
+291,BMW,M3,body,,sedan
+291,BMW,M3,size,,compact
+292,BMW,335i,body,,sedan
+292,BMW,335i,size,,compact
+294,BMW,528i,body,,sedan
+294,BMW,528i,size,,midsize
+295,BMW,535i,body,,sedan
+295,BMW,535i,size,,midsize
+297,BMW,550i,body,,sedan
+297,BMW,550i,size,,midsize
+299,BMW,740i,body,,sedan
+299,BMW,740i,size,,fullsize
+300,BMW,750i,body,,sedan
+300,BMW,750i,size,,fullsize
+302,BMW,M6,body,,sedan
+302,BMW,M6,size,,subcompact
+321,BMW,M5,body,,sedan
+321,BMW,M5,size,,midsize
+322,BMW,228i,body,,sedan
+322,BMW,228i,size,,subcompact
+323,BMW,M235i,body,,sedan
+323,BMW,M235i,size,,subcompact
+324,BMW,320i,body,,sedan
+324,BMW,320i,size,,compact
+325,BMW,328d,body,,sedan
+325,BMW,328d,size,,compact
+326,BMW,i3,body,,sedan
+326,BMW,i3,size,,subcompact
+327,BMW,i8,body,,sedan
+327,BMW,i8,size,,subcompact
+330,BMW,535d,body,,sedan
+330,BMW,535d,size,,midsize
+331,BMW,ActiveHybrid 5,body,,sedan
+331,BMW,ActiveHybrid 5,size,,midsize
+334,BMW,M2,body,,sedan
+334,BMW,M2,size,,subcompact
+335,BMW,340i,body,,sedan
+335,BMW,340i,size,,compact
+336,BMW,330e,body,,sedan
+336,BMW,330e,size,,compact
+355,Mercedes-Benz,AMG GT,body,,sports
+355,Mercedes-Benz,AMG GT,size,,compact
+373,Audi,S4,body,,sedan
+373,Audi,S4,size,,compact
+374,Audi,A6,body,,sedan
+374,Audi,A6,size,,midsize
+375,Audi,A8,body,,sedan
+375,Audi,A8,size,,midsize
+376,Audi,A3,body,,sedan
+376,Audi,A3,size,,subcompact
+377,Audi,S6,body,,sedan
+377,Audi,S6,size,,midsize
+378,Audi,S8,body,,sedan
+378,Audi,S8,size,,fullsize
+380,Audi,S5,body,,sedan
+380,Audi,S5,size,,midsize
+381,Audi,R8,body,,sports
+381,Audi,R8,size,,compact
+383,Audi,Q5,body,,suv
+383,Audi,Q5,size,,compact
+384,Audi,A7,body,,sedan
+384,Audi,A7,size,,midsize
+385,Audi,Q3,body,,suv
+385,Audi,Q3,size,,compact
+386,Audi,SQ5,body,,suv
+386,Audi,SQ5,size,,compact
+387,Audi,S3,body,,sedan
+387,Audi,S3,size,,subcompact
+388,Audi,S7,body,,sedan
+388,Audi,S7,size,,midsize
+389,Audi,RS 7,body,,sedan
+389,Audi,RS 7,size,,midsize
+391,Volkswagen,Golf,body,,hatchback
+391,Volkswagen,Golf,size,,compact
+392,Volkswagen,Passat,body,,sedan
+392,Volkswagen,Passat,size,,midsize
+393,Volkswagen,Touareg,body,,suv
+393,Volkswagen,Touareg,size,,midsize
+394,Volkswagen,Jetta,body,,sedan
+394,Volkswagen,Jetta,size,,compact
+395,Volkswagen,Eos,body,,sedan
+395,Volkswagen,Eos,size,,subcompact
+396,Volkswagen,Golf SportWagen,body,,wagon
+396,Volkswagen,Golf SportWagen,size,,midsize
+397,Volkswagen,e-Golf,body,,hatchback
+397,Volkswagen,e-Golf,size,,compact
+398,Volkswagen,Beetle,body,,sedan
+398,Volkswagen,Beetle,size,,compact
+399,Volkswagen,CC,body,,sedan
+399,Volkswagen,CC,size,,compact
+400,Volkswagen,Tiguan,body,,suv
+400,Volkswagen,Tiguan,size,,compact
+402,Volkswagen,Golf R,body,,hatchback
+402,Volkswagen,Golf R,size,,compact
+466,Mazda,MX-5,body,,sports
+466,Mazda,MX-5,size,,compact
+499,Ram,Promaster City,body,,sedan
+499,Ram,Promaster City,size,,midsize
+561,Dodge,Challenger,size,,midsize
+562,Dodge,Charger,size,,fullsize
+563,Dodge,Viper,body,,sports
+563,Dodge,Viper,size,,compact
+564,Dodge,Journey,body,,suv
+564,Dodge,Journey,size,,compact
+565,Dodge,Dart,body,,sedan
+565,Dodge,Dart,size,,midsize
+567,Dodge,Grand Caravan,body,,minivan
+567,Dodge,Grand Caravan,size,,midsize
+572,Chrysler,300,body,,sedan
+572,Chrysler,300,size,,fullsize
+573,Chrysler,Town and Country,body,,minivan
+573,Chrysler,Town and Country,size,,midsize
+574,Chrysler,200,body,,sedan
+574,Chrysler,200,size,,midsize
+586,Acura,RLX,body,,sedan
+586,Acura,RLX,size,,midsize
+587,Acura,ILX,body,,sedan
+587,Acura,ILX,size,,compact
+589,Acura,TLX,body,,sedan
+589,Acura,TLX,size,,compact
+590,Infiniti,QX50,body,,suv
+590,Infiniti,QX50,size,,compact
+591,Infiniti,Q40,body,,sedan
+591,Infiniti,Q40,size,,midsize
+592,Infiniti,Q50,body,,sedan
+592,Infiniti,Q50,size,,midsize
+593,Infiniti,Q70,body,,sedan
+593,Infiniti,Q70,size,,midsize
+598,Cadillac,ATS,body,,sedan
+598,Cadillac,ATS,size,,compact
+599,Cadillac,CTS,body,,sedan
+599,Cadillac,CTS,size,,midsize
+600,Cadillac,ELR,body,,sedan
+600,Cadillac,ELR,size,,subcompact
+601,Cadillac,XTS,body,,sedan
+601,Cadillac,XTS,size,,fullsize
+603,Cadillac,SRX,body,,suv
+603,Cadillac,SRX,size,,midsize
+604,Cadillac,CT6,body,,sedan
+604,Cadillac,CT6,size,,fullsize
+615,Porsche,Boxster,body,,sports
+615,Porsche,Boxster,size,,compact
+616,Porsche,Cayenne,body,,suv
+616,Porsche,Cayenne,size,,midsize
+617,Porsche,Cayman,body,,sports
+617,Porsche,Cayman,size,,compact
+618,Porsche,Panamera,body,,sedan
+618,Porsche,Panamera,size,,fullsize
+619,Porsche,Macan,body,,suv
+619,Porsche,Macan,size,,compact
+620,Jaguar,XJ,body,,sedan
+620,Jaguar,XJ,size,,fullsize
+621,Jaguar,XF,body,,sedan
+621,Jaguar,XF,size,,midsize
+623,Land Rover,Discovery Sport,body,,suv
+623,Land Rover,Discovery Sport,size,,compact
+624,Land Rover,Range Rover Evoque,body,,suv
+624,Land Rover,Range Rover Evoque,size,,compact
+625,Land Rover,LR4,body,,suv
+625,Land Rover,LR4,size,,midsize
+626,Land Rover,Range Rover Sport,body,,suv
+626,Land Rover,Range Rover Sport,size,,midsize
+627,Land Rover,Range Rover,body,,suv
+627,Land Rover,Range Rover,size,,midsize
+635,Toyota,86,body,,sedan
+635,Toyota,86,size,,compact
+636,Toyota,COROLLA iM,body,,hatchback
+636,Toyota,COROLLA iM,size,,midsize
+638,Toyota,Yaris iA,body,,hatchback
+638,Toyota,Yaris iA,size,,subcompact
+654,Ford,GT,body,,sports
+654,Ford,GT,size,,compact
+659,Chevrolet,Bolt EV,body,,wagon
+659,Chevrolet,Bolt EV,size,,midsize
+665,Nissan,Rogue Sport,body,,wagon
+665,Nissan,Rogue Sport,size,,midsize
+666,Hyundai,Elantra GT,body,,sedan
+666,Hyundai,Elantra GT,size,,fullsize
+667,Hyundai,Ioniq,body,,sedan
+667,Hyundai,Ioniq,size,,fullsize
+668,Kia,Niro,body,,suv
+668,Kia,Niro,size,,compact
+669,BMW,530i,body,,sedan
+669,BMW,530i,size,,midsize
+670,BMW,330i,body,,sedan
+670,BMW,330i,size,,compact
+671,BMW,540i,body,,sedan
+671,BMW,540i,size,,midsize
+685,Audi,Q7,body,,suv
+685,Audi,Q7,size,,midsize
+686,Audi,RS 3,body,,sedan
+686,Audi,RS 3,size,,subcompact
+687,Volkswagen,Golf Alltrack,body,,wagon
+687,Volkswagen,Golf Alltrack,size,,midsize
+693,Chrysler,Pacifica,size,,midsize
+694,Infiniti,Q60,body,,sedan
+694,Infiniti,Q60,size,,subcompact
+695,Infiniti,QX30,body,,sedan
+695,Infiniti,QX30,size,,compact
+697,Cadillac,XT5,body,,suv
+697,Cadillac,XT5,size,,compact
+700,Porsche,718 Boxster,body,,sports
+700,Porsche,718 Boxster,size,,compact
+701,Porsche,718 Cayman,body,,sports
+701,Porsche,718 Cayman,size,,compact
+702,Jaguar,XE,body,,sedan
+702,Jaguar,XE,size,,compact
+703,Jaguar,F-PACE,body,,suv
+703,Jaguar,F-PACE,size,,compact
+704,Land Rover,Discovery,body,,suv
+704,Land Rover,Discovery,size,,midsize
+707,Toyota,C-HR,body,,sedan
+707,Toyota,C-HR,size,,compact
+722,Nissan,Kicks,body,,suv
+722,Nissan,Kicks,size,,compact
+727,BMW,530e,body,,sedan
+727,BMW,530e,size,,compact
+732,Audi,RS 5,body,,sedan
+732,Audi,RS 5,size,,subcompact
+733,Audi,TT RS,body,,sedan
+733,Audi,TT RS,size,,subcompact
+735,Volkswagen,Tiguan Limited,body,,suv
+735,Volkswagen,Tiguan Limited,size,,compact
+738,Jaguar,E-PACE,body,,suv
+738,Jaguar,E-PACE,size,,compact
+739,Land Rover,Range Rover Velar,body,,suv
+739,Land Rover,Range Rover Velar,size,,compact
+740,Honda,Insight,body,,sedan
+740,Honda,Insight,size,,midsize
+763,Hyundai,Nexo,body,,suv
+763,Hyundai,Nexo,size,,compact
+764,Hyundai,Veloster N,body,,sedan
+764,Hyundai,Veloster N,size,,compact
+765,Subaru,Ascent,body,,suv
+765,Subaru,Ascent,size,,midsize
+778,Audi,Q8,body,,suv
+778,Audi,Q8,size,,midsize
+779,Audi,e-tron,body,,suv
+779,Audi,e-tron,size,,midsize
+780,Volkswagen,Arteon,body,,sedan
+780,Volkswagen,Arteon,size,,fullsize
